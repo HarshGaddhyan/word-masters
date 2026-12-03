@@ -6,10 +6,6 @@ Word Masters challenges players to guess a hidden five-letter word within six at
 
 This project is part of my journey toward becoming a better JavaScript developer. While building it, I'm learning how JavaScript interacts with the DOM, handles asynchronous operations, communicates with APIs, and manages application logic.
 
-## Preview
-
-![Word Masters](screenshots/word-masters.png)
-
 ✨ Features
 
 - Daily Word: Fetches the Word of the Day using an external API.
